@@ -7,7 +7,7 @@ about:
   latestVersion: "3.10.1"
   latestRelease: "3.10.1"
   latestPrerelease: "3.8.2.0rc1"
-  collectedAt: 2026-12-03T00:32:34Z
+  collectedAt: 2026-12-04T02:00:15Z
 timeline:
   created: 2012-05-15
   lastCommit: 2026-08-19
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 4666
   watcher: 143
-  fork: 610
+  fork: 611
   release: 66
   contributor: 246
-  pullRequest: 773
+  pullRequest: 774
   issue: 1557
 language:
   Python: 413792
@@ -29,63 +29,63 @@ language:
 totalBytes: 435054
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 0
-    openPR: 5
+    openPR: 6
     closedIssue: 0
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-04
-    release: 0
-    mergedPR: 0
-    openPR: 12
-    closedIssue: 0
-    openIssue: 3
-    commit: 0
-  last90d:
-    since: 2026-09-04
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 13
     closedIssue: 0
+    openIssue: 3
+    commit: 0
+  last90d:
+    since: 2026-09-05
+    release: 0
+    mergedPR: 0
+    openPR: 14
+    closedIssue: 0
     openIssue: 5
     commit: 0
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
     mergedPR: 7
-    openPR: 22
+    openPR: 23
     closedIssue: 0
     openIssue: 6
     commit: 11
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 9
-    openPR: 31
+    openPR: 32
     closedIssue: 3
     openIssue: 17
     commit: 13
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 1
     mergedPR: 11
-    openPR: 33
+    openPR: 34
     closedIssue: 6
     openIssue: 35
     commit: 24
 total:
   release: 66
   mergedPR: 646
-  openPR: 38
+  openPR: 39
   closedIssue: 1119
   openIssue: 438
   commit: 2510
 ---
 path: /home/runner/.x-repo/github.com/Guake/guake
-collectedAt: 2026-12-03T00:32:39Z
+collectedAt: 2026-12-04T02:00:17Z
 loc:
   Python:
     code: 8770
