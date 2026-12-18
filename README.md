@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,667 · **Forks**: 612 · **Open issues**: 1,557 · **Contributors**: 246
+- **Stars**: 4,669 · **Forks**: 613 · **Open issues**: 1,557 · **Contributors**: 246
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 6 | 0 | 2 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 13 | 0 | 4 | 0 |
-| last180d | 2026-06-19 | 0 | 7 | 23 | 0 | 6 | 10 |
-| 360d | 2025-12-21 | 0 | 9 | 32 | 3 | 17 | 13 |
-| last720d | 2024-12-26 | 1 | 11 | 34 | 6 | 35 | 21 |
+| 30d | 2026-11-18 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 6 | 0 | 1 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 13 | 0 | 4 | 0 |
+| last180d | 2026-06-21 | 0 | 6 | 23 | 0 | 6 | 10 |
+| 360d | 2025-12-23 | 0 | 9 | 32 | 3 | 16 | 13 |
+| last720d | 2024-12-28 | 1 | 11 | 34 | 6 | 35 | 21 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for guake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:17:16Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:30:03Z._
