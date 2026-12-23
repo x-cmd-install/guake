@@ -30,8 +30,8 @@ x install guake
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -57,12 +57,12 @@ x install guake
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 6 | 0 | 1 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 13 | 0 | 3 | 0 |
-| last180d | 2026-06-25 | 0 | 6 | 23 | 0 | 6 | 9 |
-| 360d | 2025-12-27 | 0 | 9 | 32 | 2 | 16 | 13 |
-| last720d | 2025-01-01 | 1 | 11 | 34 | 6 | 35 | 21 |
+| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 6 | 0 | 1 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 13 | 0 | 3 | 0 |
+| last180d | 2026-06-26 | 0 | 6 | 23 | 0 | 6 | 9 |
+| 360d | 2025-12-28 | 0 | 9 | 32 | 2 | 16 | 13 |
+| last720d | 2025-01-02 | 1 | 11 | 34 | 6 | 35 | 21 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ guake 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:43:05Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T07:00:39Z._
