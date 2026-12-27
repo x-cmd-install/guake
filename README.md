@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,668 · **Forks**: 615 · **Open issues**: 1,557 · **Contributors**: 246
+- **Stars**: 4,668 · **Forks**: 616 · **Open issues**: 1,557 · **Contributors**: 246
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 646 · **Open PRs**: 40 · **Closed issues**: 1119 · **Open issues**: 438 · **Commits**: 2510
+- **Releases**: 66 · **Merged PRs**: 646 · **Open PRs**: 41 · **Closed issues**: 1119 · **Open issues**: 438 · **Commits**: 2510
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 7 | 0 | 1 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 14 | 0 | 3 | 0 |
-| last180d | 2026-06-28 | 0 | 6 | 24 | 0 | 6 | 9 |
-| 360d | 2025-12-30 | 0 | 9 | 33 | 2 | 16 | 13 |
-| last720d | 2025-01-04 | 1 | 10 | 35 | 6 | 35 | 21 |
+| 30d | 2026-11-27 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 8 | 0 | 1 | 0 |
+| 90d | 2026-09-28 | 0 | 0 | 15 | 0 | 3 | 0 |
+| last180d | 2026-06-30 | 0 | 6 | 25 | 0 | 6 | 8 |
+| 360d | 2026-01-01 | 0 | 9 | 34 | 2 | 15 | 13 |
+| last720d | 2025-01-06 | 1 | 10 | 36 | 6 | 35 | 16 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for guake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:11:00Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:00Z._
