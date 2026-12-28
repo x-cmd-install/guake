@@ -1,18 +1,5 @@
-- repo: deepin_25
-  subrepo: community
-  srcname: guake
-  binnames:
-    - guake
-  visiblename: guake
-  version: "3.10"
-  origversion: 3.10-2
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: kali_rolling
+  subrepo: main
   srcname: guake
   binnames:
     - guake
@@ -24,73 +11,6 @@
     - epsilon@debian.org
   categories:
     - x11
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: guake
-  binname: guake
-  visiblename: guake
-  version: 3.10.1
-  origversion: 3.10.1-2
-  status: newest
-  summary: Python based dropdown terminal
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_11
-  srcname: guake
-  visiblename: guake
-  version: "3.10"
-  origversion: null
-  status: outdated
-  summary: Drop-down terminal for GNOME
-  maintainers:
-    - emailmatthijs@gmail.com
-    - nixpkgs@heywoodlh.io
-  licenses:
-    - GPL-2.0-or-later
-- repo: wikidata
-  srcname: Q4039743
-  visiblename: Guake
-  version: 3.10.1
-  origversion: null
-  status: newest
-  summary: drop-down terminal emulator software
-  licenses:
-    - GNU General Public License
-- repo: nix_stable_24_05
-  srcname: guake
-  visiblename: guake
-  version: "3.10"
-  origversion: null
-  status: outdated
-  summary: Drop-down terminal for GNOME
-  maintainers:
-    - emailmatthijs@gmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_11
-  srcname: guake
-  visiblename: guake
-  version: "3.10"
-  origversion: null
-  status: outdated
-  summary: Drop-down terminal for GNOME
-  maintainers:
-    - emailmatthijs@gmail.com
-    - nixpkgs@heywoodlh.io
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_05
-  srcname: guake
-  visiblename: guake
-  version: "3.10"
-  origversion: null
-  status: outdated
-  summary: Drop-down terminal for GNOME
-  maintainers:
-    - emailmatthijs@gmail.com
-    - nixpkgs@heywoodlh.io
-  licenses:
-    - GPL-2.0-or-later
 - repo: alpine_edge
   subrepo: testing
   srcname: guake
@@ -249,6 +169,46 @@
     - epsilon@debian.org
   categories:
     - x11
+- repo: deepin_25
+  subrepo: community
+  srcname: guake
+  binnames:
+    - guake
+  visiblename: guake
+  version: "3.10"
+  origversion: 3.10-2
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: guake
+  binnames:
+    - guake
+  visiblename: guake
+  version: 3.10.1
+  origversion: 3.10.1-1
+  status: newest
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - x11
+- repo: fedora_rawhide
+  subrepo: development
+  srcname: guake
+  binnames:
+    - guake
+  visiblename: guake
+  version: 3.10.1
+  origversion: 3.10.1-4.fc46
+  status: newest
+  summary: Drop-down terminal for GNOME
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: gentoo
   srcname: x11-terms/guake
   visiblename: x11-terms/guake
@@ -275,19 +235,6 @@
     - GPL-2+
   categories:
     - x11-terms
-- repo: kali_rolling
-  subrepo: main
-  srcname: guake
-  binnames:
-    - guake
-  visiblename: guake
-  version: 3.10.1
-  origversion: 3.10.1-1
-  status: newest
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - x11
 - repo: liguros_stable
   srcname: x11-terms/guake
   visiblename: x11-terms/guake
@@ -347,9 +294,9 @@
   binnames:
     - guake
   visiblename: guake
-  version: "3.10"
-  origversion: 3.10-3.mga10
-  status: outdated
+  version: 3.10.1
+  origversion: 3.10.1-2.mga11
+  status: newest
   summary: A drop-down terminal for Gnome Desktop Environment
   licenses:
     - GPLv2+
@@ -375,6 +322,64 @@
   origversion: 3.10.1-2
   status: newest
   summary: Python based dropdown terminal
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: guake
+  binname: guake
+  visiblename: guake
+  version: 3.10.1
+  origversion: 3.10.1-2
+  status: newest
+  summary: Python based dropdown terminal
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_24_05
+  srcname: guake
+  visiblename: guake
+  version: "3.10"
+  origversion: null
+  status: outdated
+  summary: Drop-down terminal for GNOME
+  maintainers:
+    - emailmatthijs@gmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_24_11
+  srcname: guake
+  visiblename: guake
+  version: "3.10"
+  origversion: null
+  status: outdated
+  summary: Drop-down terminal for GNOME
+  maintainers:
+    - emailmatthijs@gmail.com
+    - nixpkgs@heywoodlh.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: guake
+  visiblename: guake
+  version: "3.10"
+  origversion: null
+  status: outdated
+  summary: Drop-down terminal for GNOME
+  maintainers:
+    - emailmatthijs@gmail.com
+    - nixpkgs@heywoodlh.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_11
+  srcname: guake
+  visiblename: guake
+  version: "3.10"
+  origversion: null
+  status: outdated
+  summary: Drop-down terminal for GNOME
+  maintainers:
+    - emailmatthijs@gmail.com
+    - nixpkgs@heywoodlh.io
   licenses:
     - GPL-2.0-or-later
 - repo: nix_stable_26_05
@@ -472,7 +477,7 @@
     - guake-doc
   visiblename: guake
   version: "3.10"
-  origversion: 3.10-7.5
+  origversion: 3.10-7.6
   status: outdated
   summary: Drop-down terminal for GNOME
   licenses:
@@ -480,7 +485,7 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: guake
   binnames:
     - guake
@@ -493,7 +498,7 @@
   categories:
     - x11
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: guake
   binnames:
     - guake
@@ -719,6 +724,18 @@
     - epsilon@debian.org
   categories:
     - universe/x11
+- repo: vaur
+  srcname: guake-git
+  binname: guake-git
+  visiblename: guake-git
+  version: 3.1.0.r802.g1c18e87
+  origversion: 3.1.0.r802.g1c18e87-1
+  status: rolling
+  summary: Top-down terminal for Gnome using gtk3 and vte3
+  maintainers:
+    - skatox@aur
+  licenses:
+    - GPL-2.0-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: guake
@@ -732,8 +749,8 @@
     - orphan@voidlinux.org
   licenses:
     - GPL-2.0-or-later
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: ubuntu_20_04
+  subrepo: focal/universe
   srcname: guake
   binnames:
     - guake
@@ -744,19 +761,21 @@
   maintainers:
     - epsilon@debian.org
   categories:
-    - x11
+    - universe/x11
   vulnerable: true
-- repo: epel_7
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
   srcname: guake
+  binnames:
+    - guake
   visiblename: guake
-  version: 0.8.7
-  origversion: 0.8.7-1.el7
+  version: 0.8.4
+  origversion: 0.8.4-1
   status: outdated
-  summary: Drop-down terminal for GNOME
-  licenses:
-    - GPLv2+
+  maintainers:
+    - epsilon77@gmail.com
   categories:
-    - Applications/System
+    - universe/x11
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -771,6 +790,58 @@
     - epsilon@debian.org
   categories:
     - x11
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: guake
+  binnames:
+    - guake
+  visiblename: guake
+  version: 3.6.3
+  origversion: 3.6.3-2
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - x11
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: guake
+  binnames:
+    - guake
+  visiblename: guake
+  version: 3.0.5
+  origversion: 3.0.5-1
+  status: outdated
+  maintainers:
+    - epsilon77@gmail.com
+  categories:
+    - universe/x11
+  vulnerable: true
+- repo: epel_7
+  srcname: guake
+  visiblename: guake
+  version: 0.8.7
+  origversion: 0.8.7-1.el7
+  status: outdated
+  summary: Drop-down terminal for GNOME
+  licenses:
+    - GPLv2+
+  categories:
+    - Applications/System
+  vulnerable: true
+- repo: epel_8
+  srcname: guake
+  visiblename: guake
+  version: 3.7.0
+  origversion: 3.7.0-18.el8
+  status: outdated
+  summary: Drop-down terminal for GNOME
+  licenses:
+    - GPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: epel_9
   srcname: guake
@@ -876,21 +947,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_rawhide
-  subrepo: development
-  srcname: guake
-  binnames:
-    - guake
-  visiblename: guake
-  version: 3.7.0
-  origversion: 3.7.0-28.fc45
-  status: outdated
-  summary: Drop-down terminal for GNOME
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: freebsd
   srcname: x11/guake
   binname: guake
@@ -969,48 +1025,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/x11
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: guake
-  binnames:
-    - guake
-  visiblename: guake
-  version: 0.8.4
-  origversion: 0.8.4-1
-  status: outdated
-  maintainers:
-    - epsilon77@gmail.com
-  categories:
-    - universe/x11
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: guake
-  binnames:
-    - guake
-  visiblename: guake
-  version: 3.0.5
-  origversion: 3.0.5-1
-  status: outdated
-  maintainers:
-    - epsilon77@gmail.com
-  categories:
-    - universe/x11
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: guake
-  binnames:
-    - guake
-  visiblename: guake
-  version: 3.6.3
-  origversion: 3.6.3-2
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
   categories:
     - universe/x11
   vulnerable: true
