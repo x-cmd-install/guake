@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,668 · **Forks**: 616 · **Open issues**: 1,557 · **Contributors**: 246
+- **Stars**: 4,669 · **Forks**: 616 · **Open issues**: 1,557 · **Contributors**: 246
 
 ## Totals (cumulative)
 
@@ -57,12 +57,30 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 8 | 0 | 1 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 15 | 0 | 3 | 0 |
-| last180d | 2026-06-30 | 0 | 6 | 25 | 0 | 6 | 8 |
-| 360d | 2026-01-01 | 0 | 9 | 34 | 2 | 15 | 13 |
-| last720d | 2025-01-06 | 1 | 10 | 36 | 6 | 35 | 16 |
+| 30d | 2026-11-28 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 8 | 0 | 1 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 15 | 0 | 3 | 0 |
+| last180d | 2026-07-01 | 0 | 5 | 25 | 0 | 6 | 8 |
+| 360d | 2026-01-02 | 0 | 9 | 34 | 2 | 15 | 13 |
+| last720d | 2025-01-07 | 1 | 10 | 36 | 6 | 35 | 15 |
+
+## Distribution status
+
+Reported by **78** distros on [repology.org](https://repology.org/project/guake). **25** are ✅ on the latest upstream release, **49** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.10.1` | ✅ latest |
+| Debian 14 | `3.10.1` | ✅ latest |
+| Debian 13 | `3.10` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.10.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `3.10` | ⚠️ outdated |
+| Arch | `3.10.1` | ✅ latest |
+| Fedora rawhide | `3.10.1` | ✅ latest |
+| Nix unstable | `3.10.1` | ✅ latest |
+| Void | `3.10` | ⚠️ outdated |
+| Alpine edge | `3.10.1` | ✅ latest |
+| openSUSE Tumbleweed | `3.10` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +91,4 @@ Install metadata for guake lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:00Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:36:43Z._
